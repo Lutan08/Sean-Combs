@@ -1,0 +1,84 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #1a0033, #001f3f);
+    color: #222;
+}
+
+/* header och nav */
+header {
+    padding: 20px 0;
+}
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 10px 20px;
+    border-radius: 30px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    background: #ff3366;
+    transform: translateY(-2px);
+}
+
+/* för conteiner */
+.container {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 40px;
+    background: white;
+    border-radius: 25px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* för rubriker */
+h1 {
+    font-size: 40px;
+    margin-bottom: 5px;
+    background: linear-gradient(90deg, #ff3366, #9b5cff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+h2 {
+    font-size: 22px;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+/* för paragrafer */
+p {
+    line-height: 1.8;
+    font-size: 16px;
+    margin-bottom: 18px;
+}
+
+.pr {
+    font-style: italic;
+}
+
+/* för markering */
+strong {
+    color: #ff3366;
+}
+
+/* detalj */
+.container p:last-child {
+    margin-bottom: 0;
+}

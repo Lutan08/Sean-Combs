@@ -1,0 +1,114 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ff5f6d, #ffc371);
+    color: #002;
+}
+
+/* header och nav */
+header {
+    padding: 20px 0;
+}
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 10px 20px;
+    border-radius: 30px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    background: #ff3366;
+    transform: translateY(-2px);
+}
+
+/* container med "glass" effekt */
+.container {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.15); /* transparent / glass effect */
+    backdrop-filter: blur(10px);
+    border-radius: 25px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* rubriker */
+h1 {
+    font-size: 40px;
+    margin-bottom: 5px;
+    background: linear-gradient(135deg, #ff5f6d, #ffc371);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+h2 {
+    font-size: 22px;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    background: linear-gradient(135deg, #ff5f6d, #ffc371);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+
+p {
+    line-height: 1.8;
+    font-size: 16px;
+    margin-bottom: 18px;
+}
+
+.pr {
+    font-style: italic;
+}
+
+
+strong {
+    color: #ff3366;
+}
+
+
+.container p:last-child {
+    margin-bottom: 0;
+}
+
+
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: url('sean1.jpg') no-repeat center center;
+    background-size: cover; 
+    color: #002;
+}
+
+.container {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 40px;
+    background: url('sean1.jpg') no-repeat center center;
+    background-size: cover;
+    border-radius: 25px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(10px); /* behåller "glass"-effekten */
+}
+
